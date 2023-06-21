@@ -1,1 +1,1 @@
-### ✅ Пройти тест: https://obyrai.org.ua/
+### ✅ Пройти тест на https://obyrai.org.ua/
