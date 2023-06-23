@@ -42,7 +42,7 @@
 
 * *IT-інженери* — забезпечують технічне функціонування проекту.
 
-<img src="https://github.com/obyrai/obyrai-survey/assets/845773/56f7b1d4-9bad-4496-a483-5179bbc11af6" alt="community_collaboration.png" width="800px"/>
+<img src="https://github.com/obyrai/obyrai-survey/assets/845773/56f7b1d4-9bad-4496-a483-5179bbc11af6" alt="community_collaboration.png" width="1000px"/>
 
 ### 🎗️ Ваша допомога важлива
 
