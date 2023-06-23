@@ -7,7 +7,14 @@
 Пересічні українські виборці
 
 ### 🎯 Мета проекту
-Надати користувачам онлайн-тест для визначення їх соціально політичних вподобань та порівняння своїх позицій з політиками чи партіями у передвиборчий період.
+Надати користувачам онлайн-тест зі специфічними для України питаннями, щоби визначити їх соціально політичних вподобання та порівняти свої позиції з політиками чи партіями у передвиборчий період.
+
+### 💡Джерела натхнення
+* Стаття [Political spectrum](https://en.wikipedia.org/wiki/Political_spectrum) на Wikipedia
+
+* Один з найпопулярніших соціально-політичних тестів в Internet – [politicalcompass.org](http://politicalcompass.org)
+
+* Біш детальний тест специфічний для Сполучених Штатів — [iSideWith](https://www.isidewith.com)
 
 ### 🔒 Приватність та безпека
 * Усі матеріали для тесту, програмний код та контент для WEB-сайту публікуються у відкритих репозиторіях під відкритими ліцензіями та доступні усім для аудиту.
@@ -21,8 +28,8 @@
 | --- | --- | --- | --- |
 | [obyrai‑statements‑ua](https://github.com/obyrai/obyrai-statements-ua) | Питання до тесту та шкали, за якими буде оцінюватися результат | [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/summary/) | спільноті експертів |
 | [obyrai‑facts‑ua](https://github.com/obyrai/obyrai-facts-ua) | Інформація з відкритих авторитетних джерел про відповіді політиків щодо питань нашого тесту | [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/summary/) та інші відкриті ліцензії на окремий мультимедійний контент | спільноті збирачів фактів |
-| [obyrai‑survey](https://github.com/obyrai/obyrai-survey) | Програмний код тесту | Apache License 2.0 | спільноті IT-інженерів |
 | [obyrai‑site‑ua](https://github.com/obyrai/obyrai-site-ua) | Контент WEB-сайту `obyrai.org.ua` | Apache License 2.0 | спільноті IT-інженерів |
+| [obyrai‑survey](https://github.com/obyrai/obyrai-survey) | Програмний код тесту | Apache License 2.0 | спільноті IT-інженерів |
 
 ### 🤝 Взаємодія ком'юніті
 Наше ком'юніті не займається політичними срачами і з повагою відноситься до соціально-політичних переконань його учасників.
