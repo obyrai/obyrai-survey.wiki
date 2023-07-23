@@ -31,8 +31,7 @@
 | --- | --- | --- | --- |
 | [obyrai‑statements‑ua](https://github.com/obyrai/obyrai-statements-ua) | Питання до тесту та шкали, за якими буде оцінюватися результат | [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/summary/) | спільноті експертів |
 | [obyrai‑facts‑ua](https://github.com/obyrai/obyrai-facts-ua) | Інформація з відкритих авторитетних джерел про відповіді політиків щодо питань нашого тесту | [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/summary/) та інші відкриті ліцензії на окремий мультимедійний контент | спільноті збирачів фактів |
-| [obyrai‑site‑ua](https://github.com/obyrai/obyrai-site-ua) | Статичний контент WEB-сайту `obyrai.org.ua` | Apache License 2.0 | спільноті IT-інженерів |
-| [obyrai‑survey](https://github.com/obyrai/obyrai-survey) | Програмний код нашого тесту | Apache License 2.0 | спільноті IT-інженерів |
+| [obyrai‑survey](https://github.com/obyrai/obyrai-survey) | Програмний код нашого тесту та WEB-сайт | Apache License 2.0 | спільноті IT-інженерів |
 
 ### 🤝 Взаємодія ком'юніті
 > ‼️ Наша спільнота не схвалює політичні срачі та з повагою ставиться до власних переконань його учасників.
