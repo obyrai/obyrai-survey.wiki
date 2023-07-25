@@ -30,7 +30,7 @@
 | Назва репозиторія | Призначення | Розповсюджується на умовах лізенції | Підтримується завдяки |
 | --- | --- | --- | --- |
 | [obyrai‑statements‑ua](https://github.com/obyrai/obyrai-statements-ua) | Питання до тесту та шкали, за якими буде оцінюватися результат | [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/summary/) | спільноті експертів |
-| [obyrai‑facts‑ua](https://github.com/obyrai/obyrai-facts-ua) | Інформація з відкритих авторитетних джерел про відповіді політиків щодо питань нашого тесту | [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/summary/) та інші відкриті ліцензії на окремий мультимедійний контент | спільноті збирачів фактів |
+| [obyrai‑facts‑ua](https://github.com/obyrai/obyrai-facts-ua) | Інформація з відкритих авторитетних джерел про відповіді політиків, партій чи виборців щодо питань нашого тесту | [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/summary/) та інші відкриті ліцензії на окремий мультимедійний контент | спільноті збирачів фактів |
 | [obyrai‑survey](https://github.com/obyrai/obyrai-survey) | Програмний код нашого тесту та WEB-сайт | Apache License 2.0 | спільноті IT-інженерів |
 
 ### 🤝 Взаємодія ком'юніті
@@ -42,7 +42,7 @@
 
 * __IT-інженери__ — забезпечують технічне функціонування проекту.
 
-<img src="https://github.com/obyrai/obyrai-survey/assets/845773/56f7b1d4-9bad-4496-a483-5179bbc11af6" alt="community_collaboration.png" width="1000px"/>
+<img src="https://github.com/obyrai/obyrai-survey/assets/845773/e145ee2d-add3-472e-aedf-274f7f1d3f62" alt="community_collaboration.png" width="1000px"/>
 
 ### 🎗️ Ваша допомога важлива
 
