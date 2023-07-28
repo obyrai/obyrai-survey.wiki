@@ -5,4 +5,4 @@
   * спеціаліст для аудиту налаштувань Cloudflare
   * WEB дизайнер для сторінки з тестом `obyrai.org.ua`
 
-Напишіть мені на Artem.Naluzhnyy@gmail.com
+[Лишіть нам повідомлення]([Лишіть нам повідомлення](https://docs.google.com/forms/d/e/1FAIpQLSdGcbrqDGOgjaBdmQQbXnYWI2hJrTc129S7AewdfZ5rzgAoYg/viewform)).
