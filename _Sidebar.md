@@ -1,6 +1,6 @@
 ### 📖 [Wiki](Home)
 ### ✅ [Пройти тест](https://obyrai.org.ua/)
-### 🛠️ [Dev preview](https://main.obyrai-survey.pages.dev/)
+### 🛠️ [Dev preview](https://preview.obyrai.org.ua/)
 <!--
 ### Спільнота експертів
 
