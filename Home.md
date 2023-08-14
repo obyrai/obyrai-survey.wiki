@@ -24,7 +24,7 @@
 
 І трохи штучного інтелекту 🪄✨
 
-### 💡Джерела натхнення
+### 💡 Джерела натхнення
 
 * Стаття [Political spectrum](https://en.wikipedia.org/wiki/Political_spectrum) на Wikipedia
 
